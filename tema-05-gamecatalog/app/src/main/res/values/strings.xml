@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">GameCatalog</string>
+    <string name="autor_nombre">Guillermo Ortega Gallardo</string>
+    <string name="btn_entrar">Entrar al catálogo</string>
+    <string name="btn_ver_detalles">Ver detalles</string>
+    <string name="btn_volver">Volver</string>
+</resources>

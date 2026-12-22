@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Tarea05PMDM" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+
+    <style name="ToolbarTextoOscuro" parent="ThemeOverlay.Material3.Light">
+        <item name="android:textColorPrimary">#1D192B</item>
+        <item name="colorControlNormal">#1D192B</item>
+    </style>
+</resources>
