@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Los días de la semana de Guillermo Ortega</string>
+    <string name="btn_lunes">Lunes</string>
+    <string name="btn_martes">Martes</string>
+    <string name="btn_miercoles">Miércoles</string>
+    <string name="btn_jueves">Jueves</string>
+    <string name="btn_viernes">Viernes</string>
+</resources>

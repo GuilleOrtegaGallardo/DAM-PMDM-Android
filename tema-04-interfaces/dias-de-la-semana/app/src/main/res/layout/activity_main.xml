@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnLunes"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/boton_verde"
+        android:text="@string/btn_lunes"
+        android:textColor="#000000"
+        app:layout_constraintBottom_toTopOf="@+id/btnMartes"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnMartes"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/boton_verde"
+        android:text="@string/btn_martes"
+        android:textColor="#000000"
+        app:layout_constraintBottom_toTopOf="@+id/btnMiercoles"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnLunes" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnMiercoles"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/boton_verde"
+        android:text="@string/btn_miercoles"
+        android:textColor="#000000"
+        app:layout_constraintBottom_toTopOf="@+id/btnJueves"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnMartes" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnJueves"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/boton_verde"
+        android:text="@string/btn_jueves"
+        android:textColor="#000000"
+        app:layout_constraintBottom_toTopOf="@+id/btnViernes"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnMiercoles" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnViernes"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/boton_verde"
+        android:text="@string/btn_viernes"
+        android:textColor="#000000"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnJueves" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
