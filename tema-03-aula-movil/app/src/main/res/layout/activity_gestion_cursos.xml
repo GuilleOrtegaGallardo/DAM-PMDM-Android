@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".GestionCursosActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ejercicio 3: Gestión de cursos"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="20dp"
+            android:gravity="center" />
+
+        <!-- Título sección cursos -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selecciona un curso:"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <!-- RadioGroup con los cursos y sus precios oficiales -->
+        <RadioGroup
+            android:id="@+id/radioGroupCursos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/rbAndroid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Curso de Android (180 €)"
+                android:layout_marginBottom="8dp" />
+
+            <RadioButton
+                android:id="@+id/rbJava"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Curso de Java (150 €)"
+                android:layout_marginBottom="8dp" />
+
+            <RadioButton
+                android:id="@+id/rbBasesDatos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Curso de Bases de Datos (120 €)" />
+        </RadioGroup>
+
+        <!-- Título sección descuentos -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Descuentos opcionales (combinables):"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <!-- CheckBoxes para descuentos -->
+        <CheckBox
+            android:id="@+id/chkAnticipada"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Matrícula anticipada (10 %)"
+            android:layout_marginBottom="8dp" />
+
+        <CheckBox
+            android:id="@+id/chkEstudiante"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Descuento de estudiante (5 %)"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Botón Calcular -->
+        <Button
+            android:id="@+id/btnCalcularCurso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calcular importe"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Área de Resultado visual -->
+        <TextView
+            android:id="@+id/textResultadoCurso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:gravity="center"
+            android:text="" />
+
+    </LinearLayout>
+</ScrollView>

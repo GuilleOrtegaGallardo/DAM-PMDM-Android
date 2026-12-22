@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".CalculadoraActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ejercicio 2: Calculadora"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"
+            android:gravity="center" />
+
+        <!-- Operando 1 (Número real/decimal) -->
+        <EditText
+            android:id="@+id/editOp1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Primer operando"
+            android:inputType="numberDecimal|numberSigned"
+            android:layout_marginBottom="16dp"
+            android:importantForAutofill="no" />
+
+        <!-- Operando 2 (Número real/decimal) -->
+        <EditText
+            android:id="@+id/editOp2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Segundo operando"
+            android:inputType="numberDecimal|numberSigned"
+            android:layout_marginBottom="24dp"
+            android:importantForAutofill="no" />
+
+        <!-- Fila de Botones: Suma y Resta -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="12dp">
+
+            <Button
+                android:id="@+id/btnSuma"
+                android:layout_width="140dp"
+                android:layout_height="wrap_content"
+                android:text="+"
+                android:textSize="20sp"
+                android:layout_marginEnd="12dp" />
+
+            <Button
+                android:id="@+id/btnResta"
+                android:layout_width="140dp"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <!-- Fila de Botones: Multiplicación y División -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="24dp">
+
+            <Button
+                android:id="@+id/btnMultiplicacion"
+                android:layout_width="140dp"
+                android:layout_height="wrap_content"
+                android:text="×"
+                android:textSize="20sp"
+                android:layout_marginEnd="12dp" />
+
+            <Button
+                android:id="@+id/btnDivision"
+                android:layout_width="140dp"
+                android:layout_height="wrap_content"
+                android:text="÷"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <!-- Área de Resultado Claramente Identificada -->
+        <TextView
+            android:id="@+id/textResultadoCalc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resultado: "
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#0000FF"
+            android:gravity="center" />
+
+    </LinearLayout>
+</ScrollView>
