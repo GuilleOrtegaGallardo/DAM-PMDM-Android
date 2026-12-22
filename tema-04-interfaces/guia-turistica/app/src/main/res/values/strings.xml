@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Guía turística de Guillermo Luis Ortega Gallardo</string>
+    <string name="label_pais">País:</string>
+    <string name="label_precio">Precio orientativo:</string>
+    <string name="label_fecha">Fecha de actividad:</string>
+    <string name="cd_icono_destino">Imagen representativa del destino turístico</string>
+
+    <string name="destino1_nombre">La Alhambra</string>
+    <string name="destino1_pais">España</string>
+    <string name="destino1_desc">Conjunto palaciego y fortaleza histórica con vistas a Granada y Sierra Nevada.</string>
+
+    <string name="destino2_nombre">Museo del Louvre</string>
+    <string name="destino2_pais">Francia</string>
+    <string name="destino2_desc">Uno de los museos más visitados del mundo, situado en el centro de París.</string>
+
+    <string name="destino3_nombre">Torre de Londres</string>
+    <string name="destino3_pais">Reino Unido</string>
+    <string name="destino3_desc">Castillo histórico junto al río Támesis con siglos de historia y exposiciones.</string>
+</resources>

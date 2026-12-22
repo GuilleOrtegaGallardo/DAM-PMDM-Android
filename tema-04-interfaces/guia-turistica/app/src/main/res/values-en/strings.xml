@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tourism Guide by Guillermo Luis Ortega Gallardo</string>
+    <string name="label_pais">Country:</string>
+    <string name="label_precio">Estimated price:</string>
+    <string name="label_fecha">Activity date:</string>
+    <string name="cd_icono_destino">Representative image of the tourist destination</string>
+
+    <string name="destino1_nombre">The Alhambra</string>
+    <string name="destino1_pais">Spain</string>
+    <string name="destino1_desc">Historic palace and fortress complex overlooking Granada and Sierra Nevada.</string>
+
+    <string name="destino2_nombre">Louvre Museum</string>
+    <string name="destino2_pais">France</string>
+    <string name="destino2_desc">One of the most visited museums in the world, located in central Paris.</string>
+
+    <string name="destino3_nombre">Tower of London</string>
+    <string name="destino3_pais">United Kingdom</string>
+    <string name="destino3_desc">Historic castle beside the River Thames with centuries of history and exhibitions.</string>
+</resources>

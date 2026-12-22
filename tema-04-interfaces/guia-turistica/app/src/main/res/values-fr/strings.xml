@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Guide touristique de Guillermo Luis Ortega Gallardo</string>
+    <string name="label_pais">Pays :</string>
+    <string name="label_precio">Prix indicatif :</string>
+    <string name="label_fecha">Date de l\'activité :</string>
+    <string name="cd_icono_destino">Image représentative de la destination touristique</string>
+
+    <string name="destino1_nombre">L\'Alhambra</string>
+    <string name="destino1_pais">Espagne</string>
+    <string name="destino1_desc">Ensemble palatial et forteresse historique surplombant Grenade et la Sierra Nevada.</string>
+
+    <string name="destino2_nombre">Musée du Louvre</string>
+    <string name="destino2_pais">France</string>
+    <string name="destino2_desc">L\'un des musées les plus visités au monde, situé au cœur de Paris.</string>
+
+    <string name="destino3_nombre">Tour de Londres</string>
+    <string name="destino3_pais">Royaume-Uni</string>
+    <string name="destino3_desc">Château historique au bord de la Tamise chargé d\'histoire et d\'expositions.</string>
+</resources>
