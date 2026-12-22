@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Agenda de eventos de Guillermo Luis Ortega Gallardo</string>
+    <string name="label_fecha">Fecha:</string>
+    <string name="label_lugar">Lugar:</string>
+    <string name="cd_icono_evento">Icono representativo del evento</string>
+</resources>
